@@ -1,0 +1,421 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;">HTML
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gia Sư Bình Dân Số AI & Lá Chắn Số 360° | TH Cây Gáo B</title>
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --danger: #dc2626;
+      --safe: #15803d;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --text: #0f172a;
+    }
+    * { box-sizing: border-box; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+    body {
+      margin: 0;
+      background: #cbd5e1;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .phone-frame {
+      width: 100%;
+      max-width: 440px;
+      background: var(--bg);
+      min-height: 100vh;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      display: flex;
+      flex-direction: column;
+    }
+    .header {
+      background: linear-gradient(135deg, #0f766e, #0d9488);
+      color: white;
+      padding: 18px 16px;
+      text-align: center;
+    }
+    .header h1 { margin: 0; font-size: 21px; }
+    .header p { margin: 6px 0 0; font-size: 14px; opacity: 0.95; }
+
+    .tabs {
+      display: flex;
+      background: white;
+      border-bottom: 2px solid #e2e8f0;
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 15px 8px;
+      border: none;
+      background: none;
+      font-size: 16px;
+      font-weight: 700;
+      color: #475569;
+      cursor: pointer;
+      border-bottom: 4px solid transparent;
+    }
+    .tab-btn.active {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+      background: #f0fdfa;
+    }
+
+    .content { padding: 16px; flex: 1; }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 12px; font-size: 20px; color: var(--text); }
+    p.guide { font-size: 16px; color: #334155; line-height: 1.5; margin-top: 0; }
+
+    /* Nút Micro khổng lồ cho người cao tuổi */
+    .mic-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 16px 0;
+    }
+    .mic-btn {
+      width: 118px;
+      height: 118px;
+      border-radius: 50%;
+      border: none;
+      background: linear-gradient(145deg, #0d9488, #0f766e);
+      color: white;
+      font-size: 46px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(13, 148, 136, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.15s;
+    }
+    .mic-btn:active { transform: scale(0.95); }
+    .mic-btn.listening {
+      background: #dc2626;
+      animation: ripple 1.2s infinite;
+    }
+    @keyframes ripple {
+      0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.6); }
+      70% { box-shadow: 0 0 0 22px rgba(220, 38, 38, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+    }
+    .mic-status {
+      margin-top: 12px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      text-align: center;
+    }
+
+    .quick-q {
+      width: 100%;
+      text-align: left;
+      background: #f8fafc;
+      border: 2px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 13px 14px;
+      font-size: 16px;
+      font-weight: 600;
+      color: #1e293b;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+    .quick-q:hover { border-color: var(--primary); background: #f0fdfa; }
+
+    .chat-box {
+      background: #ecfdf5;
+      border: 2px solid #10b981;
+      border-radius: 16px;
+      padding: 16px;
+      margin-top: 14px;
+    }
+    .user-said {
+      font-size: 16px;
+      color: #475569;
+      margin-bottom: 10px;
+      font-style: italic;
+    }
+    .ai-reply {
+      font-size: 19px;
+      line-height: 1.55;
+      color: #064e3b;
+      font-weight: 600;
+    }
+
+    textarea {
+      width: 100%;
+      padding: 14px;
+      font-size: 17px;
+      border: 2px solid #94a3b8;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+    .btn-action {
+      width: 100%;
+      padding: 16px;
+      font-size: 18px;
+      font-weight: 700;
+      border: none;
+      border-radius: 12px;
+      color: white;
+      background: #b91c1c;
+      cursor: pointer;
+    }
+    .btn-speak {
+      margin-top: 12px;
+      padding: 10px 14px;
+      font-size: 16px;
+      font-weight: 700;
+      border-radius: 10px;
+      border: 2px solid #0f766e;
+      background: white;
+      color: #0f766e;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .alert-box {
+      padding: 16px;
+      border-radius: 14px;
+      margin-top: 14px;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+    .alert-danger {
+      background: #fef2f2;
+      border: 3px solid #dc2626;
+      color: #7f1d1d;
+    }
+    .alert-safe {
+      background: #f0fdf4;
+      border: 3px solid #16a34a;
+      color: #14532d;
+    }
+    .hidden { display: none; }
+    .footer {
+      text-align: center;
+      padding: 12px;
+      font-size: 13px;
+      color: #64748b;
+      background: white;
+      border-top: 1px solid #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+  <div class="phone-frame">
+    <div class="header">
+      <h1>GIA SƯ BÌNH DÂN SỐ AI</h1>
+      <p>Chữ cỡ lớn – Hỏi đáp giọng nói – Lá chắn chống lừa đảo 3 giây</p>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" id="tabVoice" onclick="switchMode('voice')">
+        🎙️ Gia Sư Giọng Nói
+      </button>
+      <button class="tab-btn" id="tabShield" onclick="switchMode('shield')">
+        🛡️ Lá Chắn Lừa Đảo
+      </button>
+    </div>
+
+    <!-- CHẾ ĐỘ 1: GIA SƯ GIỌNG NÓI TIẾNG VIỆT -->
+    <div class="content" id="voiceSection">
+      <div class="card">
+        <h2>Bác muốn hỏi cách dùng điện thoại?</h2>
+        <p class="guide">Bấm vào nút Micro màu xanh bên dưới và nói câu hỏi bằng tiếng Việt tự nhiên:</p>
+
+        <div class="mic-wrapper">
+          <button class="mic-btn" id="micBtn" onclick="startListening()">🎙️</button>
+          <div class="mic-status" id="micStatus">Chạm nút Micro để nói</div>
+        </div>
+
+        <p style="font-size:15px; font-weight:700; color:#475569; margin-bottom:8px;">
+          Hoặc chạm nhanh câu hỏi mẫu để nghe AI trả lời:
+        </p>
+        <button class="quick-q" onclick="askSample('Làm sao để kích hoạt VNeID mức 2?')">
+          🗣️ "Làm sao để kích hoạt VNeID mức 2?"
+        </button>
+        <button class="quick-q" onclick="askSample('Cách nộp học phí cho cháu không dùng tiền mặt?')">
+          🗣️ "Cách nộp học phí cho cháu không dùng tiền mặt?"
+        </button>
+        <button class="quick-q" onclick="askSample('Có người tự xưng công an gọi bảo chuyển tiền thì làm sao?')">
+          🗣️ "Có người tự xưng công an gọi bảo chuyển tiền thì làm sao?"
+        </button>
+
+        <div class="chat-box hidden" id="voiceResultBox">
+          <div class="user-said" id="userQuestionText"></div>
+          <div class="ai-reply" id="aiAnswerText"></div>
+          <button class="btn-speak" onclick="replaySpeech()">🔊 Nghe AI đọc lại câu trả lời</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHẾ ĐỘ 2: LÁ CHẮN CHỐNG LỪA ĐẢO TỨC THÌ 3 GIÂY -->
+    <div class="content hidden" id="shieldSection">
+      <div class="card">
+        <h2>Kiểm tra link & tin nhắn lạ (3 giây)</h2>
+        <p class="guide">Dán tin nhắn hoặc đường link nghi ngờ vào ô dưới đây để AI kiểm tra độ an toàn:</p>
+
+        <button class="quick-q" onclick="testScamSample('Cảnh báo: Tài khoản VNeID bị khóa. Bấm vào http://vneid-xacminh-nhanh.xyz để cập nhật ngay!')">
+          ⚠️ Thử link giả mạo VNeID (.xyz)
+        </button>
+        <button class="quick-q" onclick="testScamSample('Thông báo của Công an: Yêu cầu cung cấp mã OTP và chuyển 2 triệu đồng để xác minh hồ sơ.')">
+          ⚠️ Thử tin nhắn giả danh Công an đòi mã OTP
+        </button>
+        <button class="quick-q" onclick="testScamSample('Trường Tiểu học Cây Gáo B thông báo lịch họp phụ huynh chiều thứ Năm lúc 16h30.')">
+          ✅ Thử tin nhắn thông báo thật của nhà trường
+        </button>
+
+        <textarea id="scamInput" rows="3" placeholder="Dán đường link hoặc tin nhắn lạ vào đây..."></textarea>
+        <button class="btn-action" onclick="checkScam3Sec()">🛡️ KIỂM TRA LỪA ĐẢO (3 GIÂY)</button>
+
+        <div id="scamResult" class="hidden"></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      Chi đoàn Trường Tiểu học Cây Gáo B – TP. Đồng Nai<br />
+      Mô hình “Bình Dân Học Vụ Số 360°”
+    </div>
+  </div>
+
+  <script>
+    let lastReply = "";
+
+    function switchMode(mode) {
+      document.getElementById('voiceSection').classList.toggle('hidden', mode !== 'voice');
+      document.getElementById('shieldSection').classList.toggle('hidden', mode !== 'shield');
+      document.getElementById('tabVoice').classList.toggle('active', mode === 'voice');
+      document.getElementById('tabShield').classList.toggle('active', mode === 'shield');
+    }
+
+    function speakVietnamese(text) {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'vi-VN';
+        utter.rate = 0.95;
+        window.speechSynthesis.speak(utter);
+      }
+    }
+
+    function replaySpeech() {
+      if (lastReply) speakVietnamese(lastReply);
+    }
+
+    function processVoiceQuestion(question) {
+      const q = question.toLowerCase();
+      let answer = "";
+
+      if (q.includes('vneid') || q.includes('định danh')) {
+        answer = "Bác ơi, để kích hoạt VNeID mức 2, bác mang căn cước công dân gắn chip ra Công an phường hoặc đến Trạm số tại cổng Trường Tiểu học Cây Gáo B vào chiều thứ Ba, thứ Năm để các thầy cô áo xanh hỗ trợ miễn phí nhé!";
+      } else if (q.includes('học phí') || q.includes('tiền')) {
+        answer = "Dạ rất dễ bác ạ! Bác mở mục Tập Nộp Học Phí trên ứng dụng này, nhập mã học sinh của cháu rồi bấm xác nhận. Nếu chưa quen, bác nhờ cháu nhỏ Đại sứ số ở nhà hướng dẫn cùng nhé!";
+      } else if (q.includes('công an') || q.includes('lừa đảo') || q.includes('link')) {
+        answer = "Cảnh báo bác nhé! Cơ quan Công an tuyệt đối không bao giờ gọi điện yêu cầu chuyển tiền hay bấm vào đường link lạ. Bác tắt máy ngay và không làm theo hướng dẫn của họ!";
+      } else {
+        answer = "Gia sư AI đã nghe rõ câu hỏi của bác: '" + question + "'. Bác có thể mở mục Học liệu 1 phút hoặc bấm gọi Đội hình Thầy cô áo xanh Trường Tiểu học Cây Gáo B để được cầm tay chỉ việc trực tiếp ạ!";
+      }
+
+      lastReply = answer;
+      document.getElementById('voiceResultBox').classList.remove('hidden');
+      document.getElementById('userQuestionText').innerText = "Bác vừa hỏi: “" + question + "”";
+      document.getElementById('aiAnswerText').innerText = "🤖 Gia sư AI: " + answer;
+      speakVietnamese(answer);
+    }
+
+    function askSample(text) {
+      processVoiceQuestion(text);
+    }
+
+    function startListening() {
+      const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SpeechRecognition) {
+        alert("Trình duyệt trên máy này chưa bật Micro giọng nói. Bác hãy chạm vào các câu hỏi mẫu bên dưới để nghe AI trả lời nhé!");
+        return;
+      }
+
+      const recognition = new SpeechRecognition();
+      recognition.lang = 'vi-VN';
+      recognition.interimResults = false;
+
+      const micBtn = document.getElementById('micBtn');
+      const status = document.getElementById('micStatus');
+
+      recognition.onstart = function() {
+        micBtn.classList.add('listening');
+        status.innerText = "🔴 Đang nghe bác nói... (Hãy đặt câu hỏi)";
+      };
+
+      recognition.onresult = function(event) {
+        const transcript = event.results[0][0].transcript;
+        processVoiceQuestion(transcript);
+      };
+
+      recognition.onerror = function() {
+        status.innerText = "Chưa nghe rõ, bác chạm Micro nói lại nhé!";
+      };
+
+      recognition.onend = function() {
+        micBtn.classList.remove('listening');
+        status.innerText = "Chạm nút Micro để hỏi câu khác";
+      };
+
+      recognition.start();
+    }
+
+    function testScamSample(sampleText) {
+      document.getElementById('scamInput').value = sampleText;
+      checkScam3Sec();
+    }
+
+    function checkScam3Sec() {
+      const input = document.getElementById('scamInput').value.trim();
+      const box = document.getElementById('scamResult');
+      if (!input) {
+        alert("Bác vui lòng dán tin nhắn hoặc chọn 1 mẫu phía trên để kiểm tra!");
+        return;
+      }
+
+      box.classList.remove('hidden', 'alert-danger', 'alert-safe');
+      box.innerHTML = "<p style='text-align:center; font-weight:700;'>⏳ AI đang quét kiểm tra trong 3 giây...</p>";
+
+      setTimeout(() => {
+        const lower = input.toLowerCase();
+        const dangerSigns = ['http://', '.xyz', '.top', 'otp', 'khóa', 'chuyển', 'trúng thưởng', 'xác minh ngay', 'công an'];
+        const isDanger = dangerSigns.some(word => lower.includes(word));
+
+        if (isDanger) {
+          box.classList.add('alert-danger');
+          const warnMsg = "Cảnh báo nguy hiểm! Tin nhắn này có dấu hiệu lừa đảo giả mạo. Bác tuyệt đối không bấm vào đường link và không cung cấp mã OTP!";
+          box.innerHTML = `
+            <div style="font-size:21px; font-weight:800; margin-bottom:8px;">🚨 NGUY HIỂM: PHÁT HIỆN DẤU HIỆU LỪA ĐẢO!</div>
+            <p style="margin:0;">${warnMsg}</p>
+          `;
+          speakVietnamese(warnMsg);
+        } else {
+          box.classList.add('alert-safe');
+          const safeMsg = "Tin nhắn an toàn! Không phát hiện đường link độc hại hay yêu cầu chuyển tiền bất thường.";
+          box.innerHTML = `
+            <div style="font-size:21px; font-weight:800; margin-bottom:8px;">✅ AN TOÀN: TIN NHẮN HỢP LỆ</div>
+            <p style="margin:0;">${safeMsg}</p>
+          `;
+          speakVietnamese(safeMsg);
+        }
+      }, 1200);
+    }
+  </script>
+</body>
+</html></pre>
+        </body>
+    </html>
